@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Chris — Parfümberatung</title>
+  <meta name="description" content="Chris — Dein persönlicher Parfümberater. Beratung, Proben & Direktkontakt via WhatsApp." />
+  <meta name="theme-color" content="#000" />
+  <style>
+    :root{--gold:#c9a84a}
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      min-height:100vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      background:#000;
+      color:#fff;
+      font-family:system-ui,Segoe UI,Roboto,Arial;
+      padding:36px;
+    }
+    .card{
+      width:100%;
+      max-width:520px;
+      text-align:center;
+    }
+    h1{margin:0 0 6px;font-size:24px;font-weight:700}
+    p.lead{margin:0 0 20px;color:#ccc}
+    .actions{display:grid;gap:10px}
+    a.btn{
+      display:block;
+      padding:12px 14px;
+      text-decoration:none;
+      color:#000;
+      background:#fff;
+      border-radius:10px;
+      font-weight:700;
+    }
+    a.ghost{background:transparent;color:#fff;border:1px solid #fff}
+    a.insta{background:#000;color:var(--gold);border:2px solid var(--gold)}
+    footer{margin-top:16px;color:#999;font-size:13px}
+    @media (max-width:420px){body{padding:18px} h1{font-size:20px}}
+  </style>
+</head>
+<body>
+  <main class="card" role="main" aria-labelledby="title">
+    <h1 id="title">Chris — Dein persönlicher Parfümberater</h1>
+    <p class="lead">Persönliche Beratung · Proben auf Anfrage · Direkt über WhatsApp</p>
+
+    <nav class="actions" aria-label="Aktionen">
+      <!-- WhatsApp: use E.164 (country code, no leading zero) -->
+      <a class="btn" href="https://wa.me/491622358714?text=Hi%2C%20ich%20h%C3%A4tte%20gerne%20die%20Parf%C3%BCmliste" rel="noopener noreferrer" target="_blank">Parfümliste anfordern</a>
+
+      <a class="btn insta" href="https://www.instagram.com/__chris_0711/" rel="noopener noreferrer" target="_blank">Instagram</a>
+
+      <a class="btn ghost" href="https://wa.me/491622358714?text=Hi%2C%20ich%20m%C3%B6chte%20Probe%20anfragen" rel="noopener noreferrer" target="_blank">Proben anfragen</a>
+    </nav>
+
+    <footer>Minimal · Schwarz/Weiß · Hauch Gold</footer>
+  </main>
+</body>
+</html>
